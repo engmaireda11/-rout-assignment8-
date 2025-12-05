@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="CSS/all.min.css" />
+    <link rel="stylesheet" href="CSS/bootstrap.min.css" />
+    <link rel="stylesheet" href="CSS/style.css" />
+    <link rel="stylesheet" href="CSS/media.css">
+    <title>What's For Dinner</title>
+    <link rel="icon" href="images/favicon.png">
+  </head>
+  <body>
+    <header class="bg-white">
+      <nav class="py-3 px-4 navbar-expand-md navbar">
+        <div class="container">
+          <div class="d-flex justify-content-between align-item p-3s-center  w-100">
+            <div class="d-flex">
+              <div
+                class="logo d-flex justify-content-center align-items-center text-white rounded-circle"
+              >
+                <i class="fa-solid fa-utensils fs-5"></i>
+              </div>
+              <div class=" ">
+                <h1 class="fs-4 fw-bold m-0">What's For Dinner</h1>
+                <p class="m-0 fa-sm text-secondary lh-sm">
+                  Your daily meal inspiration
+                </p>
+              </div>
+            </div>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTogglerDemo02" aria-controls="navbarTogglerDemo02" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+            <div class="d-flex  align-items-center person  " id="navbarTogglerDemo02">
+              <div>
+                <i class="fa-solid  fa-bookmark text-secondary me-3 fs-5"></i>
+              </div>
+              <div>
+                <i
+                  class="fa-solid fa-clock-rotate-left fs-5 text-secondary me-3"
+                ></i>
+              </div>
+              <div>
+                <i class="fa-solid fa-gear fs-5 text-secondary me-3"></i>
+              </div>
+              <div>
+                <img
+                  src="images/avatar-4.jpg"
+                  alt="avatar-4 "
+                  class="rounded-circle"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="recpi">
+        <div class="container">
+          <div class="row g-0" id="myrow">
+             <!-- <div class="col-5">
+              <div class="position-relative h-100">
+                <img
+                  src="images/photo9.jpeg"
+                  alt="meal-img"
+                  class="w-100 h-100 object-fit-cover"
+                />
+                <div class="py-2 px-3 bg-white rounded-5 position-absolute rate ">
+                  <i class="fas fa-star text-warning"> </i>
+                  <span class="fw-semibold">4.9</span>
+                  <span class="fa-sm text-secondary">(187 reviews)</span>
+                </div>
+                <div class="d-flex  time position-absolute  justify-content-between p-4 rounded-4 bg-white ">
+                  <div class="text-center">
+                    <i class="fa-solid fa-clock fs-5 text-warning"></i>
+                    <p class="text-secondary fa-sm my-2 ">Prep Time</p>
+                    <p class="fw-bold m-0">15 min</p>
+                  </div>
+                  <div class="text-center">
+                    <i class="fa-solid fa-fire-burner text-danger  fs-5"></i>
+                    <p class="text-secondary fa-sm  my-2">Cook Time</p>
+                    <p  class="fw-bold m-0">240 min</p>
+                  </div>
+                  <div class="text-center">
+                    <i class="fa-solid fa-users  fs-5 cblue"></i>
+                    <p class="text-secondary fa-sm  my-2">Servings</p>
+                    <p  class="fw-bold m-0">4 people</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-7 bg-white">
+              <div class="info">
+                <div
+                  class="d-flex flex-wrap justify-content-between align-items-center mb-4"
+                >
+                  <div>
+                    <div class="spans">
+                      <span class="cgreen bg-green">Easy</span>
+                      <span class="cblue bg-blue">American</span>
+                    </div>
+                    <h3 class="mb-2 fs-2">BBQ Pulled Pork</h3>
+                    <p class="m-0 text-secondary">
+                      Slow-cooked tender pork in smoky barbecue sauce
+                    </p>
+                  </div>
+                  <div class="d-flex align-items-center xx">
+                    <div
+                      class="ico me-2 d-flex align-items-center justify-content-center"
+                    >
+                      <i class="fa-solid fa-bookmark"></i>
+                    </div>
+                    <div
+                      class="ico d-flex align-items-center justify-content-center"
+                    >
+                      <i class="fa-solid fa-share-nodes"></i>
+                    </div>
+                  </div>
+                </div>
+                <div class="p-3 mb-4 d-flex rounded-3 align-items-center alert">
+                  <div>
+                    <i class="fa-solid fa-triangle-exclamation fs-5"></i>
+                  </div>
+                  <div>
+                    <p class="fw-semibold m-0">Extended Preparation Time</p>
+                    <p class="m-0">
+                      This recipe requires more than 45 minutes to prepare. Plan
+                      accordingly!
+                    </p>
+                  </div>
+                </div>
+
+
+                <ul
+                  class="nav nav-pills p-3 mb-3 justify-content-between"
+                  id="pills-tab"
+                  role="tablist"
+                >
+                  <li class="nav-item" role="presentation">
+                    <button
+                      class="nav-link active fw-semibold"
+                      id="pills-home-tab"
+                      data-bs-toggle="pill"
+                      data-bs-target="#pills-home"
+                      type="button"
+                      role="tab"
+                      aria-controls="pills-home"
+                      aria-selected="true"
+                    >
+                      <i class="fa-solid fa-list-check me-2"></i>Ingredients
+                    </button>
+                  </li>
+                  <li class="nav-item" role="presentation">
+                    <button
+                      class="nav-link fw-semibold"
+                      id="pills-profile-tab"
+                      data-bs-toggle="pill"
+                      data-bs-target="#pills-profile"
+                      type="button"
+                      role="tab"
+                      aria-controls="pills-profile"
+                      aria-selected="false"
+                    >
+                      <i class="fa-solid fa-book-open me-2"></i>Instruction
+                    </button>
+                  </li>
+
+                  <li class="nav-item" role="presentation">
+                    <button
+                      class="nav-link fw-semibold"
+                      id="pills-contact-tab"
+                      data-bs-toggle="pill"
+                      data-bs-target="#pills-contact"
+                      type="button"
+                      role="tab"
+                      aria-controls="pills-contact"
+                      aria-selected="false"
+                    >
+                      <i class="fa-solid fa-chart-pie me-2"></i>Nurtition
+                    </button>
+                  </li>
+                  <li class="nav-item" role="presentation">
+                    <button
+                      class="nav-link fw-semibold"
+                      id="pills-chef-tab"
+                      data-bs-toggle="pill"
+                      data-bs-target="#pills-chef"
+                      type="button"
+                      role="tab"
+                      aria-controls="pills-chef"
+                      aria-selected="false"
+                    >
+                      <i class="fa-solid fa-lightbulb me-2"></i>Chef`s Tips
+                    </button>
+                  </li>
+                </ul>
+                <div class="tab-content" id="pills-tabContent">
+                  <div
+                    class="tab-pane fade show active p-4 rounded-4 ingre"
+                    id="pills-home"
+                    role="tabpanel"
+                    aria-labelledby="pills-home-tab"
+                    tabindex="0"
+                  >
+                    <ol class="m-0 p-0">
+                      <li>1kg pork shoulder</li>
+                      <li>1 cup BBQ sauce</li>
+                      <li>1/2 cup apple cider vinegar</li>
+                      <li>2 tablespoons brown sugar</li>
+                      <li>1 tablespoon paprika</li>
+                      <li>1 tablespoon garlic powder</li>
+                      <li>Burger buns</li>
+                      <li>Coleslaw for serving</li>
+                    </ol>
+                  </div>
+
+                  <div
+                    class="tab-pane fade instruc"
+                    id="pills-profile"
+                    role="tabpanel"
+                    aria-labelledby="pills-profile-tab"
+                    tabindex="0"
+                  >
+                    <ol class="m-0 p-0">
+                      <li>
+                        <div>1</div>
+                        Mix paprika, garlic powder, brown sugar, salt and
+                        pepper. Rub all over pork shoulder.
+                      </li>
+                      <li>
+                        <div>2</div>
+                        Place pork in slow cooker with apple cider vinegar and
+                        1/2 cup water.
+                      </li>
+                      <li>
+                        <div>3</div>
+                        Cook on low for 8 hours or high for 4 hours until meat
+                        is very tender.
+                      </li>
+                      <li>
+                        <div>4</div>
+                        Remove pork and shred with two forks. Discard excess
+                        fat.
+                      </li>
+                      <li>
+                        <div>5</div>
+                        Return shredded pork to slow cooker, mix with BBQ sauce.
+                      </li>
+                      <li>
+                        <div>6</div>
+                        Serve on toasted buns with coleslaw on top.
+                      </li>
+                    </ol>
+                  </div>
+                  <div
+                    class="tab-pane  fade"
+                    id="pills-contact"
+                    role="tabpanel"
+                    aria-labelledby="pills-contact-tab"
+                    tabindex="0"
+                  >
+                    <div class="nurtition">
+                      <div
+                      class="item rounded-4 p-3 d-flex justify-content-between"
+                    >
+                      <div class="d-flex align-items-center">
+                        <div
+                          class="icon d-flex justify-content-center align-items-center corange"
+                        >
+                          <i class="fa-solid fa-fire"></i>
+                        </div>
+                        <span class="fw-medium text-secondary">Calories</span>
+                      </div>
+
+                      <div><span class="fs-5 fw-bold">620 kcal</span></div>
+                    </div>
+                    <div
+                      class="item rounded-4 p-3 d-flex justify-content-between"
+                    >
+                      <div class="d-flex align-items-center">
+                        <div
+                          class="cblue bg-blue icon d-flex justify-content-center align-items-center"
+                        >
+                          <i class="fa-solid fa-dumbbell"></i>
+                        </div>
+                        <span class="fw-medium text-secondary">Protein</span>
+                      </div>
+
+                      <div><span class="fs-5 fw-bold">48g</span></div>
+                    </div>
+                    <div
+                      class="item rounded-4 p-3 d-flex justify-content-between"
+                    >
+                      <div class="d-flex align-items-center">
+                        <div
+                          class="cyellwo icon d-flex justify-content-center align-items-center"
+                        >
+                          <i class="fa-solid fa-wheat-awn"></i>
+                        </div>
+                        <span class="fw-medium text-secondary"
+                          >Carbohydrates</span
+                        >
+                      </div>
+
+                      <div><span class="fs-5 fw-bold">52g</span></div>
+                    </div>
+                    <div
+                      class="item rounded-4 p-3 d-flex justify-content-between"
+                    >
+                      <div class="d-flex align-items-center">
+                        <div
+                          class="cred icon d-flex justify-content-center align-items-center"
+                        >
+                          <i class="fa-solid fa-droplet"></i>
+                        </div>
+                        <span class="fw-medium text-secondary">Fat</span>
+                      </div>
+
+                      <div><span class="fs-5 fw-bold">22g</span></div>
+                    </div>
+                    <div
+                      class="item rounded-4 p-3 d-flex justify-content-between"
+                    >
+                      <div class="d-flex align-items-center">
+                        <div
+                          class="icon cgreen bg-green d-flex justify-content-center align-items-center"
+                        >
+                          <i class="fa-solid fa-seedling"></i>
+                        </div>
+                        <span class="fw-medium text-secondary">Fiber</span>
+                      </div>
+
+                      <div><span class="fs-5 fw-bold">3g</span></div>
+                    </div>
+                    <div
+                      class="item rounded-4 p-3 d-flex justify-content-between"
+                    >
+                      <div class="d-flex align-items-center">
+                        <div
+                          class="cpurple icon d-flex justify-content-center align-items-center"
+                        >
+                          <i class="fa-solid fa-cube"></i>
+                        </div>
+                        <span class="fw-medium text-secondary">Sodium</span>
+                      </div>
+
+                      <div><span class="fs-5 fw-bold">1180mg</span></div>
+                    </div>
+                    </div>
+                  </div>
+                  <div
+                    class="tab-pane fade"
+                    id="pills-chef"
+                    role="tabpanel"
+                    aria-labelledby="pills-chef-tab"
+                    tabindex="0"
+                  >
+                    <div class="d-flex  p-3 mb-3 content">
+                      <i class="fas fa-circle-check"></i>
+                      <p class="m-0">Use pork shoulder for best results - it stays moist</p>
+                    </div>
+                    <div class="d-flex  p-3 mb-3 content">
+                      <i class="fas fa-circle-check"></i>
+                      <p class="m-0">Let pork rest before shredding for juicier meat</p>
+                    </div>
+                    <div class="d-flex  p-3 mb-3 content">
+                      <i class="fas fa-circle-check"></i>
+                      <p class="m-0">Make your own BBQ sauce for better flavor</p>
+                    </div>
+                    <div class="d-flex  p-3 mb-3 content">
+                      <i class="fas fa-circle-check"></i>
+                      <p class="m-0">Leftovers freeze well for up to 3 months</p>
+                    </div>
+                  </div>
+                </div>
+
+                  <div class="pt-4 btns w-100 text-start">
+                    <button onclick="display()" class="border-0 text-white"><i class="fa-solid fa-rotate"></i> Try Another Recipe</button>
+                </div>
+              </div>
+            
+            </div> --> -->
+           
+          </div>
+
+          
+
+           
+        </div>
+      </section>
+    </main>
+    <script src="JS/bootstrap.bundle.min.js"></script>
+    <script src="JS/index.js"></script>
+  </body>
+</html>
